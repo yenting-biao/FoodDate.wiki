@@ -1,4 +1,4 @@
-`
+```
 const res = await fetch(
         `https://places.googleapis.com/v1/places/${placeId}?fields=id,displayName,formattedAddress,types&key=${process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY}`
       );
@@ -17,6 +17,6 @@ const res = await fetch(
           ]
         }
       */
-`
+```
 
 Get the restaurant types and then store them in the json; finally, store them in the database.
