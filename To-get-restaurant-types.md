@@ -1,4 +1,4 @@
-```
+```ts
 const res = await fetch(
         `https://places.googleapis.com/v1/places/${placeId}?fields=id,displayName,formattedAddress,types&key=${process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY}`
       );
